@@ -1,0 +1,27 @@
+#!/usr/bin/env python
+# coding: utf-8
+
+# In[1]:
+
+
+class Car:
+    """
+    Task 1
+    - Define a class named Car with attributes: make, model, year
+    - Initialize these attributes in the __init__ method
+    - Add a method named describe_car() that prints information about the car as "Year Make Model"
+    """
+    def __init__(self,make,model,year): # Initialise the required class attributes
+        self.make = make
+        self.model = model
+        self.year = year    
+    
+    def describe_car(self):  
+        print(f"{self.year} {self.make} {self.model}") # Add and set up the describe_car() method
+        
+# Task 2
+# Create an instance of the Car class with the following attributes and call describe_car method:
+# - Make: Toyota, Model: Corolla, Year: 2020
+foo = Car("Toyota","Corolla","2020") # Instantiate the class
+foo.describe_car() # Invoke the method
+
